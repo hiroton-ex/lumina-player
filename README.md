@@ -16,7 +16,7 @@ Windows 向けプレミアムメディアプレーヤー（Tauri v2 + React + Ty
 winget install Rustlang.Rustup
 
 # 2. プロジェクトへ移動
-cd C:\Users\hirot\Projects\lumina-player
+cd C:\Users\user\Projects\lumina-player
 
 # 3. 依存関係をインストール
 npm install
